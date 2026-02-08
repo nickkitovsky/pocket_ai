@@ -11,3 +11,4 @@ wheels/
 # Private files
 .env
 struct.txt
+app/debug_notebook.ipynb
